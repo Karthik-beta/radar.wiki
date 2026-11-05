@@ -7,6 +7,7 @@ This wiki holds reference pages. The decisions themselves live in the repository
 ## Pages
 
 - [Design tokens](Design-tokens): colours, type, spacing, radius, motion, and breakpoints. Generated from `design/tokens.json`.
+- [Brand assets](Brand-assets): the mark, icons, fonts, and social preview.
 
 ## In the repository
 

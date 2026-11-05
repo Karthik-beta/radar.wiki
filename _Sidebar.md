@@ -1,4 +1,5 @@
 - [Home](Home)
 - [Design tokens](Design-tokens)
+- [Brand assets](Brand-assets)
 - [Decision records](https://github.com/Karthik-beta/radar/tree/main/docs/adr)
 - [PRD](https://github.com/Karthik-beta/radar/blob/main/docs/prd.md)
