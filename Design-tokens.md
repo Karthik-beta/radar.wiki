@@ -13,7 +13,7 @@ Radar is dark only. Colour has two jobs: showing how long an item has waited (`w
 | ![#25272d](images/tokens/color-line.png) | `--color-line` | `#25272d` | Dividers |
 | ![#e8e9ec](images/tokens/color-text.png) | `--color-text` | `#e8e9ec` | Primary text |
 | ![#8a8d96](images/tokens/color-muted.png) | `--color-muted` | `#8a8d96` | Secondary text: repo, actor, reason |
-| ![#5d6069](images/tokens/color-faint.png) | `--color-faint` | `#5d6069` | Tertiary text: sync time, agent mark, key hints |
+| ![#808490](images/tokens/color-faint.png) | `--color-faint` | `#808490` | Tertiary text: sync time, agent mark, key hints |
 | ![#e0b062](images/tokens/color-warm.png) | `--color-warm` | `#e0b062` | Age past the first waiting threshold |
 | ![#f07a5a](images/tokens/color-hot.png) | `--color-hot` | `#f07a5a` | Age past the second waiting threshold |
 | ![#ff5a4e](images/tokens/color-red.png) | `--color-red` | `#ff5a4e` | Failing CI, and nothing else |
@@ -62,6 +62,22 @@ Radar is dark only. Colour has two jobs: showing how long an item has waited (`w
 | `--motion-duration-dismiss` | `180ms` | A dismissed row sliding out |
 | `--motion-easing-standard` | `cubic-bezier(0.2, 0, 0, 1)` |  |
 
+## Charts
+
+| Token | Value | Use |
+| --- | --- | --- |
+| `--chart-max-width` | `480px` | Widest a chart draws in a column |
+| `--chart-stat-min` | `140px` | Narrowest a number tile on Stats gets before it wraps |
+| `--chart-cell` | `10px` | Side of a heatmap or habits grid cell |
+| `--chart-gap` | `3px` | Space between grid cells |
+| `--chart-cell-radius` | `2px` | Corner of a grid cell |
+| `--chart-row` | `24px` | Height of one horizontal bar row |
+| `--chart-bar` | `10px` | Thickness of a horizontal bar |
+| `--chart-dot` | `2px` | Radius of a point on a line chart |
+| `--chart-line` | `1.5px` | Stroke of a data line |
+| `--chart-hairline` | `1px` | Dividers, gridlines, and control borders |
+| `--chart-ring` | `2px` | Focus ring |
+
 ## Breakpoints
 
 | Token | Value | Use |
@@ -77,7 +93,7 @@ Radar is dark only. Colour has two jobs: showing how long an item has waited (`w
   --color-line: #25272d;
   --color-text: #e8e9ec;
   --color-muted: #8a8d96;
-  --color-faint: #5d6069;
+  --color-faint: #808490;
   --color-warm: #e0b062;
   --color-hot: #f07a5a;
   --color-red: #ff5a4e;
@@ -105,6 +121,17 @@ Radar is dark only. Colour has two jobs: showing how long an item has waited (`w
   --radius-md: 6px;
   --motion-duration-dismiss: 180ms;
   --motion-easing-standard: cubic-bezier(0.2, 0, 0, 1);
+  --chart-max-width: 480px;
+  --chart-stat-min: 140px;
+  --chart-cell: 10px;
+  --chart-gap: 3px;
+  --chart-cell-radius: 2px;
+  --chart-row: 24px;
+  --chart-bar: 10px;
+  --chart-dot: 2px;
+  --chart-line: 1.5px;
+  --chart-hairline: 1px;
+  --chart-ring: 2px;
   --breakpoint-phone: 600px;
 }
 ```
